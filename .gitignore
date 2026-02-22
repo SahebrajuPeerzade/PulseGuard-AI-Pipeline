@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+agent1_output.txt
+agent2_output.txt
+agent3_output.txt
+.DS_Store
+*.pdf
+*.mhtml
+~$*
